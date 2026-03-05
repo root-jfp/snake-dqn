@@ -1,0 +1,6 @@
+/target
+checkpoints/checkpoint_*/
+checkpoints_cnn_v2/
+*.log
+*.png
+*.py

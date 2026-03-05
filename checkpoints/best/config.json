@@ -1,0 +1,21 @@
+{
+  "hidden_size_1": 256,
+  "hidden_size_2": 256,
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.02,
+  "epsilon_decay": 0.9995,
+  "buffer_capacity": 100000,
+  "batch_size": 64,
+  "min_replay_size": 1000,
+  "target_update_freq": 500,
+  "dueling": true,
+  "noisy_nets": false,
+  "prioritized_replay": false,
+  "per_alpha": 0.6,
+  "per_beta_start": 0.4,
+  "per_beta_frames": 100000,
+  "noisy_sigma_init": 0.5,
+  "use_cnn": false
+}
